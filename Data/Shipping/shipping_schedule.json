@@ -168,6 +168,21 @@
         }
     },
     {
+        "vessel_voyage": "CAPRICORNUS LEADER V.093",
+        "type": "RO-RO",
+        "shipping_line": "NYK",
+        "departures": [
+            {
+                "date": "2026/11/29",
+                "port": "YOKOHAMA"
+            }
+        ],
+        "arrival": {
+            "date": "2026/12/15",
+            "port": "Hambantota"
+        }
+    },
+    {
         "vessel_voyage": "HARMONY LEADER V.107",
         "type": "RO-RO",
         "shipping_line": "NYK",
