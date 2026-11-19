@@ -208,5 +208,28 @@
             "date": "O",
             "port": "Hambantota"
         }
+    },
+    {
+        "vessel_voyage": "GLOVIS SIGMA V.073",
+        "type": "RO-RO",
+        "shipping_line": "HYUNDAI GLOVIS",
+        "departures": [
+            {
+                "date": "2026/12/03",
+                "port": "KISARAZU"
+            },
+            {
+                "date": "2026/12/04",
+                "port": "YOKOHAMA"
+            },
+            {
+                "date": "2026/12/06",
+                "port": "OSAKA"
+            }
+        ],
+        "arrival": {
+            "date": "O",
+            "port": "Hambantota"
+        }
     }
 ]
