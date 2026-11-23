@@ -1,28 +1,5 @@
 [
     {
-        "vessel_voyage": "GLOVIS SUCCESS V.013",
-        "type": "RO-RO",
-        "shipping_line": "HYUNDAI GLOVIS",
-        "departures": [
-            {
-                "date": "2026/10/06",
-                "port": "KISARAZU"
-            },
-            {
-                "date": "2026/10/08",
-                "port": "OSAKA"
-            },
-            {
-                "date": "2026/10/10",
-                "port": "HAKATA"
-            }
-        ],
-        "arrival": {
-            "date": "2026/10/26",
-            "port": "Hambantota"
-        }
-    },
-    {
         "vessel_voyage": "VIKING DRIVE V.43",
         "type": "RO-RO",
         "shipping_line": "SEVEN SEALS CO.,LTD",
