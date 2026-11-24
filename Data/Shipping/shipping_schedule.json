@@ -65,25 +65,6 @@
         }
     },
     {
-        "vessel_voyage": "PLUTO LEADER V.072",
-        "type": "RO-RO",
-        "shipping_line": "NYK",
-        "departures": [
-            {
-                "date": "2026/10/08",
-                "port": "OSAKA"
-            },
-            {
-                "date": "2026/10/09",
-                "port": "KOBE"
-            }
-        ],
-        "arrival": {
-            "date": "2026/11/18",
-            "port": "Hambantota"
-        }
-    },
-    {
         "vessel_voyage": "CYGNUS LEADER V.146",
         "type": "RO-RO",
         "shipping_line": "NYK",
@@ -145,7 +126,7 @@
         }
     },
     {
-        "vessel_voyage": "CAPRICORNUS LEADER V.093",
+        "vessel_voyage": "CAPRICORNUS LEADER V.083",
         "type": "RO-RO",
         "shipping_line": "NYK",
         "departures": [
@@ -156,6 +137,25 @@
         ],
         "arrival": {
             "date": "2026/12/15",
+            "port": "Hambantota"
+        }
+    },
+    {
+        "vessel_voyage": "GLOVIS SIGMA V.073",
+        "type": "RO-RO",
+        "shipping_line": "HYUNDAI GLOVIS",
+        "departures": [
+            {
+                "date": "2026/12/06",
+                "port": "OSAKA"
+            },
+            {
+                "date": "2026/12/06",
+                "port": "KISARAZU"
+            }
+        ],
+        "arrival": {
+            "date": "2026/12/25",
             "port": "Hambantota"
         }
     },
@@ -179,29 +179,6 @@
             {
                 "date": "2026/11/20",
                 "port": "KOBE"
-            }
-        ],
-        "arrival": {
-            "date": "O",
-            "port": "Hambantota"
-        }
-    },
-    {
-        "vessel_voyage": "GLOVIS SIGMA V.073",
-        "type": "RO-RO",
-        "shipping_line": "HYUNDAI GLOVIS",
-        "departures": [
-            {
-                "date": "2026/12/03",
-                "port": "KISARAZU"
-            },
-            {
-                "date": "2026/12/04",
-                "port": "YOKOHAMA"
-            },
-            {
-                "date": "2026/12/06",
-                "port": "OSAKA"
             }
         ],
         "arrival": {
