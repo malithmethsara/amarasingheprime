@@ -108,15 +108,15 @@
         "shipping_line": "SEVEN SEALS CO.,LTD",
         "departures": [
             {
-                "date": "2026/12/01",
+                "date": "2026/12/03",
                 "port": "OSAKA"
             },
             {
-                "date": "2026/12/02",
+                "date": "2026/12/04",
                 "port": "NAGOYA"
             },
             {
-                "date": "2026/12/03",
+                "date": "2026/12/05",
                 "port": "YOKOHAMA"
             }
         ],
