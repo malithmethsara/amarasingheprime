@@ -1,20 +1,26 @@
 # Amarasinghe Prime Enterprises (Pvt) Ltd
 
-> Registered motor vehicle importing company in Sri Lanka specializing in direct Japanese auto auction sourcing, pre-shipment inspection verification, CIF shipping, and Sri Lanka Customs clearance.
+> Government-registered Japanese motor vehicle importer in Sri Lanka (Reg No: PV 00342707), providing direct Japanese auction bidding, Letter of Credit (LC) facilitation, Sri Lanka Customs clearing, and free vehicle import tax and port demurrage calculators.
 
-## Company Identity
-- **Legal Name:** Amarasinghe Prime Enterprises (Pvt) Ltd
-- **Registered Office & Yard:** 41/C Karasnagala, Alawala, Veyangoda 11100, Sri Lanka
-- **Website:** https://amarasingheprime.lk/
-- **Phone / WhatsApp:** +94 76 944 7740
-- **WhatsApp Catalog:** https://wa.me/amarasingheprime
+- **Registered Entity:** Amarasinghe Prime Enterprises (Pvt) Ltd (Reg No: PV 00342707)
+- **Head Office:** 41 C Karasnagala, Aththanagalla 11100, Western Province, Sri Lanka
+- **Phone / WhatsApp:** +94 76 944 7740 (076 944 7740)
 - **Email:** info@amarasingheprime.lk
-- **Service Area:** Islandwide, Sri Lanka (Ports of Hambantota and Colombo)
+- **Website:** https://amarasingheprime.lk/
 
-## Core Services
-- **Direct Japanese Auction Sourcing:** Bidding on USS, TAA, JU, HAA, and CAA auctions in Japan on behalf of Sri Lankan buyers.
-- **Auction Sheet & Chassis Verification:** Authenticating Japanese auction sheets, mileage records, and chassis numbers prior to purchase to prevent odometer rollback or tampered grading.
-- **Import Logistics & Customs Clearance:** End-to-end LC/telegraphic transfer coordination, JAAI/JEVIC pre-shipment inspection, marine shipping, and CUSDEC clearance through Sri Lanka Customs.
+## Tools & Calculators
 
-## Key Resources
-- [Homepage](https://amarasingheprime.lk/): Overview of vehicle import services and buyer inquiries.
+- [Sri Lanka Vehicle Import Tax Calculator](https://amarasingheprime.lk/): Calculate estimated Sri Lanka Customs import duties, CIF valuation, excise duty, VAT, luxury tax, and total landed cost in LKR using live exchange rates.
+- [Sri Lanka Port Demurrage Calculator](https://amarasingheprime.lk/demurrage-calculator.html): Estimate Colombo Port storage and demurrage charges based on vessel arrival and customs clearance dates.
+- [Japan to Sri Lanka RoRo Shipping Schedule](https://amarasingheprime.lk/shipping-schedule.html): View upcoming RoRo vessel departure dates from Japanese ports and estimated arrival dates at the Port of Colombo.
+
+## Company & Guides
+
+- [About Amarasinghe Prime Enterprises](https://amarasingheprime.lk/about.html): Overview of our vehicle import process, LC opening support, direct Japanese auction bidding, and Business Registration Certificate (PV 00342707).
+- [Vehicle Import Blog & Guides](https://amarasingheprime.lk/blog/index.html): Guides on importing Japanese vehicles to Sri Lanka, CIF vs. FOB pricing, LC banking rules, and duty structures.
+- [Contact Us](https://amarasingheprime.lk/contact.html): Office location in Aththanagalla, phone, WhatsApp, email, and direct vehicle inquiry form.
+
+## Optional
+
+- [Privacy Policy](https://amarasingheprime.lk/privacy.html): Data collection and privacy terms for amarasingheprime.lk.
+- [Terms of Use](https://amarasingheprime.lk/terms.html): Website usage terms and tax calculation disclaimers.
