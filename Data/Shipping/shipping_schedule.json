@@ -103,29 +103,6 @@
         }
     },
     {
-        "vessel_voyage": "VIKING DRIVE V.44",
-        "type": "RO-RO",
-        "shipping_line": "SEVEN SEALS CO.,LTD",
-        "departures": [
-            {
-                "date": "2026/12/03",
-                "port": "OSAKA"
-            },
-            {
-                "date": "2026/12/04",
-                "port": "NAGOYA"
-            },
-            {
-                "date": "2026/12/05",
-                "port": "YOKOHAMA"
-            }
-        ],
-        "arrival": {
-            "date": "2026/12/15",
-            "port": "Hambantota"
-        }
-    },
-    {
         "vessel_voyage": "CAPRICORNUS LEADER V.083",
         "type": "RO-RO",
         "shipping_line": "NYK",
@@ -137,6 +114,29 @@
         ],
         "arrival": {
             "date": "2026/12/15",
+            "port": "Hambantota"
+        }
+    },
+    {
+        "vessel_voyage": "VIKING DRIVE V.44",
+        "type": "RO-RO",
+        "shipping_line": "SEVEN SEALS CO.,LTD",
+        "departures": [
+            {
+                "date": "2026/12/07",
+                "port": "OSAKA"
+            },
+            {
+                "date": "2026/12/08",
+                "port": "NAGOYA"
+            },
+            {
+                "date": "2026/12/09",
+                "port": "YOKOHAMA"
+            }
+        ],
+        "arrival": {
+            "date": "2026/12/21",
             "port": "Hambantota"
         }
     },
