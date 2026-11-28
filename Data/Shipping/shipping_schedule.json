@@ -65,21 +65,6 @@
         }
     },
     {
-        "vessel_voyage": "CYGNUS LEADER V.146",
-        "type": "RO-RO",
-        "shipping_line": "NYK",
-        "departures": [
-            {
-                "date": "2026/10/13",
-                "port": "NAGOYA"
-            }
-        ],
-        "arrival": {
-            "date": "2026/11/18",
-            "port": "Hambantota"
-        }
-    },
-    {
         "vessel_voyage": "NESTOR RAY V.013",
         "type": "RO-RO",
         "shipping_line": "HYUNDAI GLOVIS",
