@@ -23,25 +23,6 @@
         }
     },
     {
-        "vessel_voyage": "KING QUEST V.033",
-        "type": "RO-RO",
-        "shipping_line": "NYK",
-        "departures": [
-            {
-                "date": "2026/10/16",
-                "port": "NAGOYA"
-            },
-            {
-                "date": "2026/10/18",
-                "port": "YOKOHAMA"
-            }
-        ],
-        "arrival": {
-            "date": "2026/11/09",
-            "port": "Hambantota"
-        }
-    },
-    {
         "vessel_voyage": "JUPITER LEADER V.084",
         "type": "RO-RO",
         "shipping_line": "NYK",
@@ -93,7 +74,7 @@
         "shipping_line": "NYK",
         "departures": [
             {
-                "date": "2026/11/29",
+                "date": "2026/12/01",
                 "port": "YOKOHAMA"
             }
         ],
