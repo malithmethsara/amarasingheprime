@@ -1,28 +1,5 @@
 [
     {
-        "vessel_voyage": "VIKING DRIVE V.43",
-        "type": "RO-RO",
-        "shipping_line": "SEVEN SEALS CO.,LTD",
-        "departures": [
-            {
-                "date": "2026/10/17",
-                "port": "OSAKA"
-            },
-            {
-                "date": "2026/10/20",
-                "port": "NAGOYA"
-            },
-            {
-                "date": "2026/10/21",
-                "port": "YOKOHAMA"
-            }
-        ],
-        "arrival": {
-            "date": "2026/11/02",
-            "port": "Hambantota"
-        }
-    },
-    {
         "vessel_voyage": "JUPITER LEADER V.084",
         "type": "RO-RO",
         "shipping_line": "NYK",
