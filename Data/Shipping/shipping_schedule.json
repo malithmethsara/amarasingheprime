@@ -98,7 +98,7 @@
             }
         ],
         "arrival": {
-            "date": "2026/12/25",
+            "date": "2026/12/29",
             "port": "Hambantota"
         }
     },
@@ -149,6 +149,25 @@
             {
                 "date": "2026/11/20",
                 "port": "KOBE"
+            }
+        ],
+        "arrival": {
+            "date": "O",
+            "port": "Hambantota"
+        }
+    },
+    {
+        "vessel_voyage": "RCC AMSTERDAM V.054J",
+        "type": "RO-RO",
+        "shipping_line": "HYUNDAI GLOVIS",
+        "departures": [
+            {
+                "date": "2027/01/02",
+                "port": "OSAKA"
+            },
+            {
+                "date": "2027/01/02",
+                "port": "KISARAZU"
             }
         ],
         "arrival": {
