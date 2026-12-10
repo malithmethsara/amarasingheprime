@@ -66,7 +66,7 @@
         "shipping_line": "SEVEN SEALS CO.,LTD",
         "departures": [
             {
-                "date": "2026/12/10",
+                "date": "2026/12/11",
                 "port": "OSAKA"
             },
             {
@@ -79,7 +79,7 @@
             }
         ],
         "arrival": {
-            "date": "2026/12/25",
+            "date": "2026/12/26",
             "port": "Hambantota"
         }
     },
