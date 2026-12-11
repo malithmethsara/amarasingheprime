@@ -1,28 +1,5 @@
 [
     {
-        "vessel_voyage": "JUPITER LEADER V.084",
-        "type": "RO-RO",
-        "shipping_line": "NYK",
-        "departures": [
-            {
-                "date": "2026/10/25",
-                "port": "NAGOYA"
-            },
-            {
-                "date": "2026/10/26",
-                "port": "YOKOHAMA"
-            },
-            {
-                "date": "2026/10/28",
-                "port": "OSAKA"
-            }
-        ],
-        "arrival": {
-            "date": "2026/11/12",
-            "port": "Hambantota"
-        }
-    },
-    {
         "vessel_voyage": "NESTOR RAY V.013",
         "type": "RO-RO",
         "shipping_line": "HYUNDAI GLOVIS",
