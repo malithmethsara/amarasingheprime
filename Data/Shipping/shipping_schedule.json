@@ -107,6 +107,25 @@
         }
     },
     {
+        "vessel_voyage": "RCC AMSTERDAM V.000",
+        "type": "RO-RO",
+        "shipping_line": "HYUNDAI",
+        "departures": [
+            {
+                "date": "2027/01/04",
+                "port": "OSAKA"
+            },
+            {
+                "date": "2027/01/06",
+                "port": "KISARAZU"
+            }
+        ],
+        "arrival": {
+            "date": "2027/01/25",
+            "port": "Hambantota"
+        }
+    },
+    {
         "vessel_voyage": "HARMONY LEADER V.107",
         "type": "RO-RO",
         "shipping_line": "NYK",
@@ -126,25 +145,6 @@
             {
                 "date": "2026/11/20",
                 "port": "KOBE"
-            }
-        ],
-        "arrival": {
-            "date": "O",
-            "port": "Hambantota"
-        }
-    },
-    {
-        "vessel_voyage": "RCC AMSTERDAM V.054J",
-        "type": "RO-RO",
-        "shipping_line": "HYUNDAI GLOVIS",
-        "departures": [
-            {
-                "date": "2027/01/02",
-                "port": "OSAKA"
-            },
-            {
-                "date": "2027/01/02",
-                "port": "KISARAZU"
             }
         ],
         "arrival": {
