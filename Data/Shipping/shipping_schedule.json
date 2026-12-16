@@ -107,9 +107,9 @@
         }
     },
     {
-        "vessel_voyage": "RCC AMSTERDAM V.000",
+        "vessel_voyage": "RCC AMSTERDAM V.054",
         "type": "RO-RO",
-        "shipping_line": "HYUNDAI",
+        "shipping_line": "HYUNDAI GLOVIS",
         "departures": [
             {
                 "date": "2027/01/04",
