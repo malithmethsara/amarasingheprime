@@ -112,11 +112,11 @@
         "shipping_line": "HYUNDAI GLOVIS",
         "departures": [
             {
-                "date": "2027/01/02",
+                "date": "2027/01/03",
                 "port": "OSAKA"
             },
             {
-                "date": "2027/01/05",
+                "date": "2027/01/07",
                 "port": "KISARAZU"
             }
         ],
