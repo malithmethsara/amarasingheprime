@@ -13,7 +13,7 @@ JSON_FILE = "Data/Shipping/shipping_schedule.json"
 # Leave False to match your current live output exactly.
 # Change to True only if you want to hide already-arrived vessels or replace "O" with "TBA".
 FILTER_PAST_VESSELS = False
-NORMALIZE_TBA_DATES = False
+NORMALIZE_TBA_DATES = True
 
 DATE_PORT_RE = re.compile(r"^(\d{4}/\d{2}/\d{2})\s+(.+)$")
 SL_TZ = timezone(timedelta(hours=5, minutes=30))
