@@ -2,12 +2,16 @@ name: Daily Shipping Schedule Scraper
 
 on:
   schedule:
-    # 00:43 UTC = 06:13 AM Sri Lanka Time (Off-peak, avoids queue delays)
-    - cron: '43 0 * * *'  
-  workflow_dispatch: # Allows manual trigger from GitHub Actions tab anytime
+    # 00:43 UTC = 06:13 AM Sri Lanka Time (adjust if you use a different time)
+    - cron: '43 0 * * *'
+  workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: shipping-scraper
+  cancel-in-progress: false
 
 jobs:
   scrape-shipping:
@@ -16,6 +20,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          token: ${{ secrets.PAGES_PUSH_TOKEN }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -35,11 +41,12 @@ jobs:
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
           git add Data/Shipping/shipping_schedule.json
-          
-          # Check if there are actual updates to commit
+
           if git diff --staged --quiet; then
             echo "No schedule changes detected today."
           else
-            git commit -m "Automated update: Japan to Hambantota shipping schedule [skip ci]"
-            git push
+            BRANCH="$(git rev-parse --abbrev-ref HEAD)"
+            git commit -m "Automated update: Japan to Hambantota shipping schedule"
+            git pull --rebase origin "$BRANCH"
+            git push origin "$BRANCH"
           fi
