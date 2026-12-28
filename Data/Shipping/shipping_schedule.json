@@ -1,28 +1,5 @@
 [
     {
-        "vessel_voyage": "NESTOR RAY V.013",
-        "type": "RO-RO",
-        "shipping_line": "HYUNDAI GLOVIS",
-        "departures": [
-            {
-                "date": "2026/11/10",
-                "port": "KISARAZU"
-            },
-            {
-                "date": "2026/11/12",
-                "port": "OSAKA"
-            },
-            {
-                "date": "2026/11/14",
-                "port": "HAKATA"
-            }
-        ],
-        "arrival": {
-            "date": "2026/11/29",
-            "port": "Hambantota"
-        }
-    },
-    {
         "vessel_voyage": "CAPRICORNUS LEADER V.083",
         "type": "RO-RO",
         "shipping_line": "NYK",
@@ -153,7 +130,22 @@
         }
     },
     {
-        "vessel_voyage": "GLOVIS COURAGE V.102",
+        "vessel_voyage": "GLOVIS CENTURY V.101",
+        "type": "RO-RO",
+        "shipping_line": "HYUNDAI GLOVIS",
+        "departures": [
+            {
+                "date": "2026/12/24",
+                "port": "HAKATA"
+            }
+        ],
+        "arrival": {
+            "date": "TBA",
+            "port": "Hambantota"
+        }
+    },
+    {
+        "vessel_voyage": "GLOVIS COURAGE V.103",
         "type": "RO-RO",
         "shipping_line": "HYUNDAI GLOVIS",
         "departures": [
