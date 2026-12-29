@@ -57,6 +57,29 @@
         }
     },
     {
+        "vessel_voyage": "VIKING DRIVE V.45",
+        "type": "RO-RO",
+        "shipping_line": "SEVEN SEALS CO.,LTD",
+        "departures": [
+            {
+                "date": "2027/01/21",
+                "port": "OSAKA"
+            },
+            {
+                "date": "2027/01/22",
+                "port": "NAGOYA"
+            },
+            {
+                "date": "2027/01/23",
+                "port": "YOKOHAMA"
+            }
+        ],
+        "arrival": {
+            "date": "2027/01/06",
+            "port": "Hambantota"
+        }
+    },
+    {
         "vessel_voyage": "HERCULES LEADER V.122",
         "type": "RO-RO",
         "shipping_line": "NYK",
