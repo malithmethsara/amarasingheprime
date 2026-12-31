@@ -126,33 +126,6 @@
         }
     },
     {
-        "vessel_voyage": "HARMONY LEADER V.107",
-        "type": "RO-RO",
-        "shipping_line": "NYK",
-        "departures": [
-            {
-                "date": "2026/11/15",
-                "port": "YOKOHAMA"
-            },
-            {
-                "date": "2026/11/16",
-                "port": "NAGOYA"
-            },
-            {
-                "date": "2026/11/19",
-                "port": "OSAKA"
-            },
-            {
-                "date": "2026/11/20",
-                "port": "KOBE"
-            }
-        ],
-        "arrival": {
-            "date": "TBA",
-            "port": "Hambantota"
-        }
-    },
-    {
         "vessel_voyage": "GLOVIS CENTURY V.101",
         "type": "RO-RO",
         "shipping_line": "HYUNDAI GLOVIS",
